@@ -2,7 +2,7 @@
 
 ***
 
-* 題目修改上傳題目測資，judgeserver 不給改 test_case chmod
+* 題目修改上傳題目測資，judgeserver 不給改 test_case 資料夾 chmod
 ```python
 test_case_id = rand_str()
 test_case_dir = os.path.join(settings.TEST_CASE_DIR, test_case_id)
