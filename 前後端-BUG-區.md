@@ -16,3 +16,10 @@ os.mkdir(test_case_dir)
 
 我這邊都先註解掉，不知道怎麼修BUG。
 看起來不會有問題，可能有安全性問題??
+
+***
+# 前端BUG存放地
+***
+## Highlight Bug
+when use anchor link, it will translate code classname to meta(?).
+so, the highlight.js/lib/cpp.js line: 101、175、188, all to comment.
